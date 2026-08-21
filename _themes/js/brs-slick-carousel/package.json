@@ -1,0 +1,108 @@
+{
+  "_args": [
+    [
+      {
+        "raw": "brs-slick-carousel",
+        "scope": null,
+        "escapedName": "brs-slick-carousel",
+        "name": "brs-slick-carousel",
+        "rawSpec": "",
+        "spec": "latest",
+        "type": "tag"
+      },
+      "E:\\_client files\\BRSCMSV2_5-Procaccianti\\CMS"
+    ]
+  ],
+  "_from": "brs-slick-carousel@latest",
+  "_id": "brs-slick-carousel@1.9.4",
+  "_inCache": true,
+  "_location": "/brs-slick-carousel",
+  "_phantomChildren": {},
+  "_requested": {
+    "raw": "brs-slick-carousel",
+    "scope": null,
+    "escapedName": "brs-slick-carousel",
+    "name": "brs-slick-carousel",
+    "rawSpec": "",
+    "spec": "latest",
+    "type": "tag"
+  },
+  "_requiredBy": [
+    "#USER"
+  ],
+  "_resolved": "https://pkgs.dev.azure.com/braveriversolutions/_packaging/Brs-Slick-Slider/npm/registry/brs-slick-carousel/-/brs-slick-carousel-1.9.4.tgz",
+  "_shasum": "5f8cb90b1ad00216e37b79c983f97351740946e1",
+  "_shrinkwrap": null,
+  "_spec": "brs-slick-carousel",
+  "_where": "E:\\_client files\\BRSCMSV2_5-Procaccianti\\CMS",
+  "author": {
+    "name": "Ken Wheeler",
+    "email": "ken_wheeler@me.com"
+  },
+  "bugs": {
+    "url": "https://github.com/kenwheeler/slick/issues"
+  },
+  "contributors": [
+    {
+      "name": "ken wheeler",
+      "email": "ken_wheeler@me.com",
+      "url": "http://kenwheeler.github.io/"
+    },
+    {
+      "name": "simon goellner",
+      "email": "simey.me@gmail.com",
+      "url": "http://simey.me"
+    },
+    {
+      "name": "ahmad el-alfy",
+      "email": "ahmadalfy@gmail.com",
+      "url": "http://www.alfy.me"
+    },
+    {
+      "name": "leggomuhgreggo",
+      "email": "gwestneat@gmail.com"
+    },
+    {
+      "name": "ashley mcknight",
+      "email": "ash@sharpteef.net"
+    },
+    {
+      "name": "Peter Holyoke",
+      "email": "pholyoke@braveriver.com"
+    }
+  ],
+  "dependencies": {},
+  "description": "The last carousel you'll ever need. Fork by Brave River Solutions.",
+  "devDependencies": {},
+  "directories": null,
+  "dist": {
+    "shasum": "5f8cb90b1ad00216e37b79c983f97351740946e1",
+    "tarball": "https://pkgs.dev.azure.com/braveriversolutions/_packaging/Brs-Slick-Slider/npm/registry/brs-slick-carousel/-/brs-slick-carousel-1.9.4.tgz"
+  },
+  "gitHead": "a429ecba04e9eebf3c26f0e789d4b5dc88c7bc1d",
+  "homepage": "https://github.com/kenwheeler/slick#readme",
+  "keywords": [
+    "carousel",
+    "slick",
+    "responsive",
+    "js",
+    "slider"
+  ],
+  "license": "MIT",
+  "main": "slick/slick.js",
+  "name": "brs-slick-carousel",
+  "optionalDependencies": {},
+  "peerDependencies": {
+    "jquery": ">=1.8.0"
+  },
+  "readme": "ERROR: No README data found!",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kenwheeler/slick.git"
+  },
+  "scripts": {
+    "minify": "uglifyjs slick/slick.js --compress --mangle --output slick/slick.min.js",
+    "refreshVSToken": "vsts-npm-auth -config .npmrc"
+  },
+  "version": "1.9.4"
+}
